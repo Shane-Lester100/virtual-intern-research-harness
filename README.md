@@ -18,7 +18,7 @@ Give it a research keyword and up to three sites you trust, and it searches thos
 |---|---|
 | **Problem** | Researching a topic across trusted sites means searching each one, opening every page and keeping notes somewhere. |
 | **Approach** | A command-line app runs `keyword site:domain` queries through the Google Custom Search API for 1 to 3 reference sites, checks each result page, and stores the query, sites, pages and analysis fields in a 7-table MySQL schema tied to the user's account. |
-| **Result** | The retrieval, storage, account and review commands are all built. The analysis step (summary, sentiment and who, what, where) returns placeholder values. Adding real NLP there was the next step. |
+| **Result** | The retrieval, storage, account and review commands are all built. The analysis step (summary, sentiment and who, what, where) is a placeholder that returns stub values. TextBlob was going to go there in 2018. Today it would be an LLM. |
 | **Stack** | Python, MySQL (mysql-connector), Google Custom Search API (google-api-python-client), requests, BeautifulSoup |
 | **Context** | Built in fall 2018 for Hunter College's database course; the last major update was December 2018. Republished in 2026 as a clean copy: the Google API key, search engine ID, local database login and a test email are replaced with placeholders, and the old git history isn't included. Not re-run in 2026. |
 
@@ -35,7 +35,7 @@ flowchart LR
 1. **Log in.** Enter an email or username and password, or create an account. Three wrong passwords end the session.
 2. **Ask.** `CreateAnalysis` takes a search string, 1 to 3 reference sites and how many pages to return (1 to 25).
 3. **Retrieve.** For each reference site the app runs a site-restricted Google Custom Search query and collects the matching pages, checking that each one loads.
-4. **Analyze.** Each page goes through the analysis step. In this version it returns placeholder values for the summary, sentiment and who, what and where fields. This is the slot where a model plugs in.
+4. **Analyze.** Each page goes through the analysis step. In this version it's a placeholder that returns stub values for the summary, sentiment and who, what and where fields. The placeholder is where TextBlob was going to go, and where an LLM would plug in today.
 5. **Store.** The query, its reference sites, each page's URL and raw content, and its analysis fields are written to MySQL and linked to the user.
 6. **Review.** Other commands list every saved analysis, open one, update it, delete one or all of them, or delete the account.
 
@@ -45,7 +45,7 @@ Looking back, this was a harness before the model existed. The parts that took t
 - **Traceability:** every result keeps its source URL and raw content next to the derived analysis.
 - **Human control:** users can review, update and delete what the system produced.
 
-The analysis step was the only placeholder. Today an LLM would fill that slot, and the next thing I'd add is evaluation: checking each summary against the stored raw content before it's saved.
+The analysis step was the only placeholder. TextBlob was going to fill it in 2018. Today an LLM would, and the next thing I'd add is evaluation: checking each summary against the stored raw content before it's saved.
 
 ## Data model
 | Table | What it holds |
