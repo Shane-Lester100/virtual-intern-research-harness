@@ -18,7 +18,7 @@ Give it a research keyword and up to three sites you trust, and it searches thos
 |---|---|
 | **Problem** | Researching a topic across trusted sites means searching each one, opening every page and keeping notes somewhere. |
 | **Approach** | A command-line app runs `keyword site:domain` queries through the Google Custom Search API for 1 to 3 reference sites, checks each result page, and stores the query, sites, pages and analysis fields in a 7-table MySQL schema tied to the user's account. |
-| **Result** | The retrieval, storage, account and review commands are all built. The analysis step (summary, sentiment and who, what, where) is a placeholder that returns stub values. TextBlob was the plan in 2018, and today it would be an LLM. |
+| **Result** | The retrieval, storage, account and review commands are all built. The analysis step (summary, sentiment and who, what, where) is a placeholder that returns stub values. TextBlob was going to go there in 2018. Today it would be an LLM. |
 | **Stack** | Python, MySQL (mysql-connector), Google Custom Search API (google-api-python-client), requests, BeautifulSoup |
 | **Context** | Built in fall 2018 for Hunter College's database course; the last major update was December 2018. Republished in 2026 as a clean copy: the Google API key, search engine ID, local database login and a test email are replaced with placeholders, and the old git history isn't included. Not re-run in 2026. |
 
@@ -45,7 +45,7 @@ Looking back, this was a harness before the model existed. The parts that took t
 - **Traceability:** every result keeps its source URL and raw content next to the derived analysis.
 - **Human control:** users can review, update and delete what the system produced.
 
-The analysis step was the only placeholder: TextBlob was going to fill it in 2018, and today an LLM would. The next thing I'd add is evaluation: checking each summary against the stored raw content before it's saved.
+The analysis step was the only placeholder. TextBlob was going to fill it in 2018. Today an LLM would, and the next thing I'd add is evaluation: checking each summary against the stored raw content before it's saved.
 
 ## Data model
 | Table | What it holds |
@@ -111,6 +111,9 @@ Currently the interface is a command line application and the NLP layer is extre
 The last major update was in December 2018.
 
 </details>
+
+## How this repo was made
+This is a 2026 clean copy of my 2018 project from Hunter College's database course. The original contained a hard-coded API key, so I used Claude to make a clean single-commit copy with placeholders, and I wrote this README together with Claude. The design and the original code are mine, and I reviewed every change.
 
 ---
 <sub>Built by <b>Shane Lester</b>, data analytics director building AI products for pricing, billing and data quality. <a href="https://www.linkedin.com/in/shane-l">LinkedIn</a> · <a href="https://github.com/Shane-Lester100">GitHub</a></sub>
