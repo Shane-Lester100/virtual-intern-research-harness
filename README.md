@@ -22,6 +22,9 @@ Give it a research keyword and up to three sites you trust, and it searches thos
 | **Stack** | Python, MySQL (mysql-connector), Google Custom Search API (google-api-python-client), requests, BeautifulSoup |
 | **Context** | Built in fall 2018 for Hunter College's database course; the last major update was December 2018. Republished in 2026 as a clean copy: the Google API key, search engine ID, local database login and a test email are replaced with placeholders, and the old git history isn't included. Not re-run in 2026. |
 
+## How this repo was made
+This is a 2026 clean copy of my 2018 project from Hunter College's database course. The original contained a hard-coded API key, so I used Claude to make a clean single-commit copy with placeholders, and I wrote this README together with Claude. The design and the original code are mine, and I reviewed every change.
+
 ## How it works
 ```mermaid
 flowchart LR
@@ -111,9 +114,6 @@ Currently the interface is a command line application and the NLP layer is extre
 The last major update was in December 2018.
 
 </details>
-
-## How this repo was made
-This is a 2026 clean copy of my 2018 project from Hunter College's database course. The original contained a hard-coded API key, so I used Claude to make a clean single-commit copy with placeholders, and I wrote this README together with Claude. The design and the original code are mine, and I reviewed every change.
 
 ---
 <sub>Built by <b>Shane Lester</b>, data analytics director building AI products for pricing, billing and data quality. <a href="https://www.linkedin.com/in/shane-l">LinkedIn</a> · <a href="https://github.com/Shane-Lester100">GitHub</a></sub>
