@@ -20,10 +20,10 @@ Give it a research keyword and up to three sites you trust, and it searches thos
 | **Approach** | A command-line app runs `keyword site:domain` queries through the Google Custom Search API for 1 to 3 reference sites, checks each result page, and stores the query, sites, pages and analysis fields in a 7-table MySQL schema tied to the user's account. |
 | **Result** | The retrieval, storage, account and review commands are all built. The analysis step (summary, sentiment and who, what, where) is a placeholder that returns stub values. TextBlob was going to go there in 2018. Today it would be an LLM. |
 | **Stack** | Python, MySQL (mysql-connector), Google Custom Search API (google-api-python-client), requests, BeautifulSoup |
-| **Context** | Built in fall 2018 for Hunter College's database course; the last major update was December 2018. Republished in 2026 as a clean copy: the Google API key, search engine ID, local database login and a test email are replaced with placeholders, and the old git history isn't included. Not re-run in 2026. |
+| **Context** | Built in fall 2018 for Hunter College's database course; the last major update was December 2018. |
 
 ## How this repo was made
-This is a 2026 clean copy of my 2018 project from Hunter College's database course. The original contained a hard-coded API key, so I used Claude to make a clean single-commit copy with placeholders, and I updated this README from the original, which is available below, with Claude. The design and the original code are mine, and I reviewed every change.
+I built this in fall 2018 for Hunter College's database course. The design and code are mine. I updated this README from the original, which is available below, with Claude.
 
 ## How it works
 ```mermaid
