@@ -23,7 +23,7 @@ Give it a research keyword and up to three sites you trust, and it searches thos
 | **Context** | Built in fall 2018 for Hunter College's database course; the last major update was December 2018. Republished in 2026 as a clean copy: the Google API key, search engine ID, local database login and a test email are replaced with placeholders, and the old git history isn't included. Not re-run in 2026. |
 
 ## How this repo was made
-This is a 2026 clean copy of my 2018 project from Hunter College's database course. The original contained a hard-coded API key, so I used Claude to make a clean single-commit copy with placeholders, and I wrote this README together with Claude. The design and the original code are mine, and I reviewed every change.
+This is a 2026 clean copy of my 2018 project from Hunter College's database course. The original contained a hard-coded API key, so I used Claude to make a clean single-commit copy with placeholders, and I updated this README from the original, which is available below, with Claude. The design and the original code are mine, and I reviewed every change.
 
 ## How it works
 ```mermaid
